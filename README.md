@@ -23,35 +23,35 @@
 
 ```bash
 # Tmdb Hosts Start
-18.238.96.86                tmdb.org
-18.155.173.53               api.tmdb.org
-18.238.109.48               files.tmdb.org
-18.155.173.2                themoviedb.org
-52.85.132.26                api.themoviedb.org
-18.155.173.2                www.themoviedb.org
-52.85.132.109               auth.themoviedb.org
-169.150.249.165             image.tmdb.org
-143.244.50.89               images.tmdb.org
-98.82.155.134               imdb.com
-18.155.172.74               www.imdb.com
-18.155.172.74               secure.imdb.com
-18.155.172.74               s.media-imdb.com
+18.160.200.103              tmdb.org
+13.32.205.37                api.tmdb.org
+3.167.163.44                files.tmdb.org
+108.159.227.111             themoviedb.org
+3.170.103.4                 api.themoviedb.org
+108.159.227.111             www.themoviedb.org
+99.86.77.65                 auth.themoviedb.org
+169.150.236.100             image.tmdb.org
+185.93.1.246                images.tmdb.org
+98.82.158.179               imdb.com
+3.168.36.161                www.imdb.com
+3.168.36.161                secure.imdb.com
+3.168.36.161                s.media-imdb.com
 44.215.137.99               us.dd.imdb.com
-18.155.172.74               www.imdb.to
-44.215.137.99               origin-www.imdb.com
-23.222.3.162                ia.media-imdb.com
-65.8.197.76                 thetvdb.com
-65.8.197.76                 api.thetvdb.com
-23.222.3.162                ia.media-imdb.com
-151.101.129.16              f.media-amazon.com
-52.85.132.124               imdb-video.media-imdb.com
+3.168.36.161                www.imdb.to
+98.82.158.179               origin-www.imdb.com
+143.204.251.85              ia.media-imdb.com
+3.162.172.98                thetvdb.com
+3.167.162.86                api.thetvdb.com
+18.160.217.231              ia.media-imdb.com
+151.101.193.16              f.media-amazon.com
+52.85.40.46                 imdb-video.media-imdb.com
 148.113.196.166             webservice.fanart.tv
-172.67.74.146               images.fanart.tv
-158.69.209.125              assets.fanart.tv
-104.26.12.126               fanart.tv
-104.20.13.80                api.trakt.tv
+104.26.12.126               images.fanart.tv
+158.69.210.98               assets.fanart.tv
+172.67.74.146               fanart.tv
+104.20.14.80                api.trakt.tv
 104.20.14.80                trakt.tv
-# Update time: 2026-12-12T11:04:40+08:00
+# Update time: 2026-12-13T09:52:16+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/cnwikee/CheckTMDB
@@ -59,29 +59,29 @@
 
 ```
 
-该内容会自动定时更新， 数据更新时间：2026-12-12T11:04:40+08:00
+该内容会自动定时更新， 数据更新时间：2026-12-13T09:52:16+08:00
 
 #### 2.1.2 IPv6地址复制下面的内容
 
 ```bash
 # Tmdb Hosts Start
-2600:9000:2776:3200:10:db24:6940:93a1              tmdb.org
-2600:9000:246b:7000:10:fb02:4000:93a1              api.tmdb.org
-2600:9000:2778:9800:5:da10:7440:93a1               files.tmdb.org
-2600:9000:246b:c00:e:5373:440:93a1                 themoviedb.org
-2600:9000:2073:fc00:c:174a:c400:93a1               api.themoviedb.org
-2600:9000:246b:7800:e:5373:440:93a1                www.themoviedb.org
-2600:9000:2073:6800:16:e4a1:eb00:93a1              auth.themoviedb.org
-2400:52e0:1a01::1109:1                             image.tmdb.org
-2400:52e0:1a01::1000:1                             images.tmdb.org
-2600:1405:8400:12::173e:e28c                       ia.media-imdb.com
-2600:1405:8400:12::173e:e28c                       ia.media-imdb.com
-2a04:4e42:200::272                                 f.media-amazon.com
-2606:4700:20::681a:d7e                             images.fanart.tv
-2606:4700:20::681a:d7e                             fanart.tv
-2606:4700:10::6814:e50                             api.trakt.tv
-2606:4700:10::6814:e50                             trakt.tv
-# Update time: 2026-12-12T11:04:40+08:00
+2600:9000:2340:d200:10:db24:6940:93a1              tmdb.org
+2600:9000:2015:f200:10:fb02:4000:93a1              api.tmdb.org
+2600:9000:27da:b200:5:da10:7440:93a1               files.tmdb.org
+2600:9000:233d:4e00:e:5373:440:93a1                themoviedb.org
+2600:9000:287c:b200:c:174a:c400:93a1               api.themoviedb.org
+2600:9000:233d:400:e:5373:440:93a1                 www.themoviedb.org
+2600:9000:2137:1400:16:e4a1:eb00:93a1              auth.themoviedb.org
+2400:52e0:1a00::940:1                              image.tmdb.org
+2400:52e0:1a00::871:1                              images.tmdb.org
+2600:9000:2137:4600:1d:d7f6:39d6:dba1              ia.media-imdb.com
+2600:9000:2852:e000:1d:d7f6:39d6:dba1              ia.media-imdb.com
+2a04:4e42:400::272                                 f.media-amazon.com
+2606:4700:20::ac43:4a92                            images.fanart.tv
+2606:4700:20::ac43:4a92                            fanart.tv
+2606:4700:10::6814:d50                             api.trakt.tv
+2606:4700:10::6814:d50                             trakt.tv
+# Update time: 2026-12-13T09:52:16+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/cnwikee/CheckTMDB
@@ -89,7 +89,7 @@
 
 ```
 
-该内容会自动定时更新， 数据更新时间：2026-12-12T11:04:40+08:00
+该内容会自动定时更新， 数据更新时间：2026-12-13T09:52:16+08:00
 
 > [!NOTE]
 > 由于项目搭建在Github Aciton，延时数据获取于Github Action 虚拟主机网络环境，请自行测试可用性，建议使用本地网络环境自动设置。
